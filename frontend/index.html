@@ -4,7 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AI Platform | AI Creator</title>
+<title>AI Platform</title>
 
 <style>
 * {
@@ -15,27 +15,27 @@
 }
 
 body {
-    background: #f3f5fb;
+    background: #f3f5fa;
     color: #20243a;
+    line-height: 1.6;
 }
 
 header {
-    background: #171b35;
+    background: #171d36;
     color: white;
-    padding: 30px 8%;
+    padding: 24px 8%;
 }
 
 header h1 {
-    font-size: 32px;
+    font-size: 30px;
 }
 
 header p {
-    color: #c5c9e0;
-    margin-top: 10px;
+    color: #cbd2ee;
 }
 
 nav {
-    background: #252b4c;
+    background: #252d4e;
     padding: 14px 8%;
     display: flex;
     gap: 25px;
@@ -45,174 +45,185 @@ nav {
 nav a {
     color: white;
     text-decoration: none;
-    font-size: 14px;
 }
 
-main {
-    max-width: 1000px;
-    margin: 35px auto;
-    padding: 20px;
+nav a:hover {
+    color: #91b5ff;
+}
+
+section {
+    padding: 35px 8%;
+}
+
+h2 {
+    margin-bottom: 15px;
+    color: #202b50;
+}
+
+h3 {
+    margin-bottom: 12px;
+}
+
+p {
+    margin-bottom: 12px;
 }
 
 .card {
     background: white;
-    padding: 28px;
-    margin-bottom: 24px;
-    border-radius: 14px;
-    box-shadow: 0 4px 18px #0000000d;
-}
-
-h2 {
-    margin-bottom: 12px;
-}
-
-h3 {
-    margin-bottom: 8px;
-}
-
-.description {
-    color: #68708a;
-    line-height: 1.7;
+    padding: 25px;
+    margin: 20px 0;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #0000000d;
 }
 
 button {
-    background: #5555d9;
+    background: #4058c8;
     color: white;
     border: none;
-    padding: 13px 22px;
-    border-radius: 8px;
+    padding: 11px 18px;
+    border-radius: 7px;
     cursor: pointer;
-    margin-top: 18px;
-    font-size: 15px;
+    margin: 7px 5px 7px 0;
 }
 
 button:hover {
-    background: #3939ae;
+    background: #293eaa;
 }
 
 button:disabled {
-    background: #999;
+    opacity: 0.6;
     cursor: not-allowed;
 }
 
 input, select {
-    width: 100%;
-    padding: 12px;
-    border: 1px solid #d5d8e5;
+    padding: 11px;
+    border: 1px solid #cbd0df;
     border-radius: 7px;
-    margin-top: 8px;
+    margin: 7px 5px 7px 0;
+    max-width: 100%;
 }
 
-label {
-    display: block;
-    margin-top: 18px;
-    font-size: 14px;
-}
-
-.inputs {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 15px;
-    margin-top: 15px;
-}
-
-.result {
-    margin-top: 18px;
-    padding: 15px;
-    background: #eef0ff;
-    border-radius: 8px;
-    display: none;
-    line-height: 1.7;
-    white-space: pre-line;
-    overflow-wrap: anywhere;
+input[type="number"] {
+    width: 150px;
 }
 
 table {
     width: 100%;
     border-collapse: collapse;
     margin-top: 15px;
-    display: block;
-    overflow-x: auto;
+    background: white;
 }
 
 th, td {
     border: 1px solid #ddd;
     padding: 10px;
     text-align: left;
-    white-space: nowrap;
 }
 
 th {
-    background: #eef0ff;
+    background: #e9edfb;
 }
 
-.lab-stage {
-    background: #f3f5fb;
-    border: 1px solid #e0e3ef;
-    padding: 20px;
-    border-radius: 10px;
-    margin-top: 14px;
-    transition: 0.3s;
+.result {
+    background: #edf2ff;
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 15px;
+    white-space: pre-wrap;
 }
 
-.lab-stage.completed {
-    background: #e1f5e8;
-    border-color: #9bd5ae;
+.stages {
+    border-left: 4px solid #ccd3e8;
+    padding-left: 20px;
+    margin: 20px 0;
 }
 
-.stage-status {
-    font-size: 13px;
-    margin-top: 10px;
-    color: #68708a;
-    font-weight: bold;
+.stage {
+    padding: 13px;
+    margin: 12px 0;
+    background: #f0f1f5;
+    border-radius: 8px;
 }
 
-.lab-stage.completed .stage-status {
-    color: #247442;
+.stage.completed {
+    background: #e3f7e9;
+    border-left: 4px solid #259b50;
 }
 
-.lab-arrow {
-    text-align: center;
-    font-size: 22px;
-    color: #777;
-    margin-top: 8px;
+.mentor-box {
+    background: #171d36;
+    color: white;
+    padding: 25px;
+    border-radius: 14px;
 }
 
 .robot {
-    background: #171b35;
-    color: white;
-    padding: 24px;
-    border-radius: 12px;
+    font-size: 55px;
     text-align: center;
 }
 
-.robot-face {
-    font-size: 55px;
-    margin-bottom: 12px;
+.chat-area {
+    background: white;
+    color: #20243a;
+    padding: 18px;
+    border-radius: 10px;
+    min-height: 150px;
+    margin: 18px 0;
 }
 
-.robot-message {
-    color: #e1e4ff;
-    line-height: 1.7;
+.chat-message {
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 8px;
+    background: #edf2ff;
+}
+
+.user-message {
+    background: #e5f5e9;
+}
+
+.chat-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.chat-controls input {
+    flex: 1;
+    min-width: 180px;
+}
+
+.quick-questions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+}
+
+.quick-questions button {
+    background: #6575b8;
+    font-size: 13px;
 }
 
 footer {
+    background: #171d36;
+    color: white;
     text-align: center;
-    padding: 25px;
-    color: #777;
+    padding: 22px;
 }
 
-@media(max-width: 600px) {
-    .inputs {
-        grid-template-columns: 1fr;
+.status {
+    color: #3155bd;
+    font-weight: bold;
+}
+
+@media(max-width:600px) {
+    header, nav, section {
+        padding-left: 5%;
+        padding-right: 5%;
     }
 
     .card {
-        padding: 20px;
-    }
-
-    header h1 {
-        font-size: 26px;
+        padding: 17px;
     }
 }
 </style>
@@ -220,7 +231,7 @@ footer {
 
 <body>
 
-<header>
+<header id="home">
     <h1>AI Platform</h1>
     <p>Learn AI. Train Models. Explore Intelligence.</p>
 </header>
@@ -232,200 +243,198 @@ footer {
     <a href="#mentor">Robot Mentor</a>
 </nav>
 
-<main>
-
-<section class="card" id="home">
+<section>
     <h2>Welcome to AI Platform</h2>
-    <p class="description">
+    <p>
         A practical learning platform where students can upload datasets,
         train machine learning models, explore predictions and understand
         how Artificial Intelligence learns from data.
     </p>
 </section>
 
-<section class="card" id="creator">
+<section id="creator">
     <h2>AI Creator</h2>
-    <p class="description">
-        Start with a sample model or upload your own CSV dataset.
-    </p>
+    <p>Start with a sample model or upload your own CSV dataset.</p>
 
-    <h3 style="margin-top:25px;">Try Your First AI Model</h3>
-    <p class="description">Train a machine learning model using the Iris dataset.</p>
-
-    <button id="irisButton" onclick="trainIris()">Train Iris Model</button>
-    <div id="irisResult" class="result"></div>
-
-    <hr style="margin:28px 0; border:0; border-top:1px solid #eee;">
-
-    <h3>Upload Your Dataset</h3>
-    <p class="description">
-        Upload a CSV file. Maximum file size: 5 MB.
-        This version supports numeric input features.
-    </p>
-
-    <label for="csvFile">Choose CSV Dataset</label>
-    <input type="file" id="csvFile" accept=".csv">
-
-    <button id="uploadButton" onclick="uploadDataset()">Upload Dataset</button>
-
-    <div id="uploadResult" class="result"></div>
-    <div id="preview"></div>
-
-    <hr style="margin:28px 0; border:0; border-top:1px solid #eee;">
-
-    <h3>Train Your Own AI Model</h3>
-    <p class="description">
-        Select the column that your model should learn to predict.
-    </p>
-
-    <label for="targetColumn">Target Column</label>
-    <select id="targetColumn" disabled>
-        <option value="">Upload a dataset first</option>
-    </select>
-
-    <button id="trainButton" onclick="trainUploaded()" disabled>
-        Train Uploaded Dataset
-    </button>
-
-    <div id="trainingResult" class="result"></div>
-
-    <hr style="margin:28px 0; border:0; border-top:1px solid #eee;">
-
-    <h3>Test Your Uploaded Model</h3>
-    <p class="description">
-        Enter values for each numeric feature to get a prediction.
-    </p>
-
-    <div id="predictionInputs" class="inputs">
-        Upload and train a dataset to create prediction fields.
+    <div class="card">
+        <h3>Try Your First AI Model</h3>
+        <p>Train a machine learning model using the Iris dataset.</p>
+        <button id="irisButton" onclick="trainIris()">Train Iris Model</button>
+        <div id="irisResult" class="result">Your result will appear here.</div>
     </div>
 
-    <button id="predictButton" onclick="predictUploaded()" disabled>
-        Predict
-    </button>
+    <div class="card">
+        <h3>Upload Your Dataset</h3>
+        <p>Upload a CSV file. Maximum file size: 5 MB.</p>
+        <input type="file" id="csvFile" accept=".csv">
+        <button id="uploadButton" onclick="uploadDataset()">Upload Dataset</button>
+        <div id="uploadResult" class="result">Waiting for dataset.</div>
 
-    <div id="predictionResult" class="result"></div>
+        <div id="previewArea"></div>
+    </div>
+
+    <div class="card">
+        <h3>Train Your Own AI Model</h3>
+        <p>Select the column your model should learn to predict.</p>
+        <select id="targetColumn">
+            <option value="">Select target column</option>
+        </select>
+        <button id="trainButton" onclick="trainUploaded()">Train Uploaded Dataset</button>
+        <div id="trainResult" class="result">Waiting for training.</div>
+    </div>
+
+    <div class="card">
+        <h3>Test Your Uploaded Model</h3>
+        <p>Enter values for each numeric feature to get a prediction.</p>
+        <div id="predictionInputs"></div>
+        <button id="predictButton" onclick="predictUploaded()">Predict</button>
+        <div id="predictionResult" class="result">Waiting for prediction.</div>
+    </div>
 </section>
 
-<section class="card" id="lab">
+<section id="lab">
     <h2>Virtual AI Lab</h2>
-    <p class="description">
-        Explore the main stages of a machine learning experiment.
-        Train a dataset to see which stages have been completed.
-    </p>
+    <p>Explore the main stages of a machine learning experiment.</p>
 
-    <div class="lab-stage" id="lab1">
-        <h3>1. Dataset Preparation</h3>
-        <p>Data is uploaded and prepared for the experiment.</p>
-        <p class="stage-status" id="status1">Waiting for dataset</p>
-    </div>
+    <div class="stages">
+        <div class="stage" id="stage1">
+            <h3>1. Dataset Preparation</h3>
+            <p>Data is uploaded and prepared for the experiment.</p>
+            <span>Waiting for dataset</span>
+        </div>
 
-    <div class="lab-arrow">↓</div>
+        <div class="stage" id="stage2">
+            <h3>2. Data Splitting</h3>
+            <p>The dataset is divided into training and testing data.</p>
+            <span>Not started</span>
+        </div>
 
-    <div class="lab-stage" id="lab2">
-        <h3>2. Data Splitting</h3>
-        <p>The dataset is divided into training and testing data.</p>
-        <p class="stage-status" id="status2">Waiting</p>
-    </div>
+        <div class="stage" id="stage3">
+            <h3>3. Model Training</h3>
+            <p>The Decision Tree learns patterns from the training data.</p>
+            <span>Not started</span>
+        </div>
 
-    <div class="lab-arrow">↓</div>
+        <div class="stage" id="stage4">
+            <h3>4. Model Evaluation</h3>
+            <p>The model makes predictions on test data and its accuracy is calculated.</p>
+            <span>Not started</span>
+        </div>
 
-    <div class="lab-stage" id="lab3">
-        <h3>3. Model Training</h3>
-        <p>The Decision Tree learns patterns from the training data.</p>
-        <p class="stage-status" id="status3">Waiting</p>
-    </div>
-
-    <div class="lab-arrow">↓</div>
-
-    <div class="lab-stage" id="lab4">
-        <h3>4. Model Evaluation</h3>
-        <p>The model makes predictions on test data and its accuracy is calculated.</p>
-        <p class="stage-status" id="status4">Waiting</p>
-    </div>
-
-    <div class="lab-arrow">↓</div>
-
-    <div class="lab-stage" id="lab5">
-        <h3>5. AI Prediction</h3>
-        <p>The trained model predicts the result for new input data.</p>
-        <p class="stage-status" id="status5">Waiting</p>
-    </div>
-
-    <div id="labMessage" class="result" style="display:block;">
-        Upload a dataset to begin your Virtual AI Lab experiment.
+        <div class="stage" id="stage5">
+            <h3>5. AI Prediction</h3>
+            <p>The trained model predicts the result for new input data.</p>
+            <span>Not started</span>
+        </div>
     </div>
 </section>
 
-<section class="card" id="mentor">
+<section id="mentor">
     <h2>Robot Mentor</h2>
 
-    <div class="robot">
-        <div class="robot-face">🤖</div>
-        <h3>AI Learning Assistant</h3>
-        <p class="robot-message" id="robotMessage">
-            Hello! Welcome to AI Platform.
-            Upload a dataset and train your first machine learning model.
-            I will guide you through the learning process.
+    <div class="mentor-box">
+        <div class="robot">🤖</div>
+        <h3 style="text-align:center;color:white;">AI Learning Assistant</h3>
+        <p style="text-align:center;">
+            Ask me questions about Artificial Intelligence and Machine Learning!
         </p>
+
+        <div class="chat-area" id="chatArea">
+            <div class="chat-message">
+                <strong>Robot Mentor:</strong>
+                Hello! I am your AI learning assistant. Ask me anything about
+                datasets, training, testing, accuracy or prediction.
+            </div>
+        </div>
+
+        <div class="quick-questions">
+            <button onclick="askQuick('What is AI?')">What is AI?</button>
+            <button onclick="askQuick('What is a dataset?')">Dataset</button>
+            <button onclick="askQuick('What is model training?')">Model Training</button>
+            <button onclick="askQuick('What is accuracy?')">Accuracy</button>
+            <button onclick="askQuick('What is prediction?')">Prediction</button>
+            <button onclick="askQuick('What is overfitting?')">Overfitting</button>
+        </div>
+
+        <div class="chat-controls">
+            <input
+                type="text"
+                id="mentorInput"
+                placeholder="Ask your AI question..."
+                onkeydown="if(event.key==='Enter') askMentor()"
+            >
+            <button onclick="askMentor()">Ask Mentor</button>
+        </div>
     </div>
 </section>
-
-</main>
 
 <footer>
     AI Platform | Learn AI. Build AI. Explore AI.
 </footer>
 
 <script>
-
-let featureColumns = [];
+let uploadedFeatures = [];
 let datasetUploaded = false;
 let modelTrained = false;
 
 function showMessage(id, message) {
-    const box = document.getElementById(id);
-    box.style.display = "block";
-    box.textContent = message;
+    document.getElementById(id).textContent = message;
 }
 
 function mentorSpeak(message) {
-    document.getElementById("robotMessage").textContent = message;
+    addChatMessage("Robot Mentor", message, false);
 }
 
-function updateVirtualLab(completed, message) {
-    const labels = [
-        "Dataset received",
-        "Training and testing data separated",
-        "Decision Tree training completed",
-        "Model evaluation completed",
-        "Prediction completed"
-    ];
+function addChatMessage(sender, message, isUser) {
+    const area = document.getElementById("chatArea");
+    const div = document.createElement("div");
 
-    for (let i = 1; i <= 5; i++) {
-        const stage = document.getElementById("lab" + i);
-        const status = document.getElementById("status" + i);
+    div.className = isUser
+        ? "chat-message user-message"
+        : "chat-message";
 
-        if (i <= completed) {
-            stage.classList.add("completed");
-            status.textContent = "✓ " + labels[i - 1];
-        } else {
-            stage.classList.remove("completed");
-            status.textContent = "Waiting";
-        }
+    const strong = document.createElement("strong");
+    strong.textContent = sender + ": ";
+
+    const content = document.createElement("span");
+    content.textContent = message;
+
+    div.appendChild(strong);
+    div.appendChild(content);
+    area.appendChild(div);
+
+    area.scrollTop = area.scrollHeight;
+}
+
+function updateStage(number, completed) {
+    const stage = document.getElementById("stage" + number);
+
+    if (completed) {
+        stage.classList.add("completed");
+        stage.querySelector("span").textContent = "✓ Completed";
+    } else {
+        stage.classList.remove("completed");
+        stage.querySelector("span").textContent =
+            number === 1 ? "Waiting for dataset" : "Not started";
     }
+}
 
-    showMessage("labMessage", message);
+function resetStages() {
+    for (let i = 1; i <= 5; i++) {
+        updateStage(i, false);
+    }
 }
 
 async function trainIris() {
     const button = document.getElementById("irisButton");
     button.disabled = true;
-
     showMessage("irisResult", "Training Iris model...");
 
     try {
-        const response = await fetch("/train", { method: "POST" });
+        const response = await fetch("/train", {
+            method: "POST"
+        });
+
         const data = await response.json();
 
         if (!response.ok) {
@@ -434,26 +443,31 @@ async function trainIris() {
 
         showMessage(
             "irisResult",
-            "Iris model trained successfully!\nAccuracy: " +
-            (data.accuracy * 100).toFixed(2) + "%"
+            "Model trained successfully!\n" +
+            "Accuracy: " + (data.accuracy * 100).toFixed(2) + "%\n" +
+            "Training samples: " + data.training_samples +
+            "\nTesting samples: " + data.testing_samples
         );
 
-        mentorSpeak("The Iris model has been trained successfully. You can now explore its predictions.");
+        mentorSpeak("Your Iris model has been trained successfully. A model learns patterns from examples.");
 
     } catch (error) {
-        showMessage("irisResult", error.message);
+        showMessage("irisResult", "Error: " + error.message);
     } finally {
         button.disabled = false;
     }
 }
 
 async function uploadDataset() {
-    const file = document.getElementById("csvFile").files[0];
+    const fileInput = document.getElementById("csvFile");
+    const button = document.getElementById("uploadButton");
 
-    if (!file) {
-        showMessage("uploadResult", "Please choose a CSV file.");
+    if (!fileInput.files.length) {
+        showMessage("uploadResult", "Please select a CSV file first.");
         return;
     }
+
+    const file = fileInput.files[0];
 
     if (!file.name.toLowerCase().endsWith(".csv")) {
         showMessage("uploadResult", "Please select a CSV file.");
@@ -465,12 +479,10 @@ async function uploadDataset() {
         return;
     }
 
-    const button = document.getElementById("uploadButton");
-    button.disabled = true;
-
     const formData = new FormData();
     formData.append("file", file);
 
+    button.disabled = true;
     showMessage("uploadResult", "Uploading dataset...");
 
     try {
@@ -487,32 +499,17 @@ async function uploadDataset() {
 
         datasetUploaded = true;
         modelTrained = false;
-        featureColumns = [];
+        uploadedFeatures = [];
 
-        const target = document.getElementById("targetColumn");
-        target.innerHTML = "";
+        document.getElementById("targetColumn").innerHTML =
+            '<option value="">Select target column</option>';
 
-        const placeholder = document.createElement("option");
-        placeholder.value = "";
-        placeholder.textContent = "Select target column";
-        target.appendChild(placeholder);
+        document.getElementById("predictionInputs").innerHTML = "";
+        showMessage("trainResult", "Waiting for training.");
+        showMessage("predictionResult", "Waiting for prediction.");
 
-        data.columns.forEach(column => {
-            const option = document.createElement("option");
-            option.value = column;
-            option.textContent = column;
-            target.appendChild(option);
-        });
-
-        target.disabled = false;
-        document.getElementById("trainButton").disabled = false;
-        document.getElementById("predictButton").disabled = true;
-
-        document.getElementById("trainingResult").style.display = "none";
-        document.getElementById("predictionResult").style.display = "none";
-
-        document.getElementById("predictionInputs").textContent =
-            "Train your dataset to create prediction fields.";
+        resetStages();
+        updateStage(1, true);
 
         showMessage(
             "uploadResult",
@@ -520,78 +517,86 @@ async function uploadDataset() {
             data.rows + "\nColumns: " + data.columns.length
         );
 
-        displayPreview(data.columns, data.preview);
+        displayPreview(data.preview);
 
-        updateVirtualLab(1, "Dataset uploaded successfully. Ready for training.");
+        data.columns.forEach(column => {
+            const option = document.createElement("option");
+            option.value = column;
+            option.textContent = column;
+            document.getElementById("targetColumn").appendChild(option);
+        });
 
-        mentorSpeak("Great! Your dataset has been uploaded. Select the target column to train your model.");
+        mentorSpeak("Dataset received! A dataset is a collection of information used to teach a machine learning model.");
 
     } catch (error) {
-        showMessage("uploadResult", error.message);
+        datasetUploaded = false;
+        showMessage("uploadResult", "Error: " + error.message);
     } finally {
         button.disabled = false;
     }
 }
 
-function displayPreview(columns, rows) {
-    const container = document.getElementById("preview");
-    container.replaceChildren();
+function displayPreview(rows) {
+    const area = document.getElementById("previewArea");
 
-    const heading = document.createElement("h3");
-    heading.textContent = "Dataset Preview (First 5 Rows)";
-    heading.style.marginTop = "22px";
-    container.appendChild(heading);
+    if (!rows || rows.length === 0) {
+        area.textContent = "No preview available.";
+        return;
+    }
 
     const table = document.createElement("table");
-    const headerRow = document.createElement("tr");
+    const header = document.createElement("tr");
 
-    columns.forEach(column => {
+    Object.keys(rows[0]).forEach(key => {
         const th = document.createElement("th");
-        th.textContent = column;
-        headerRow.appendChild(th);
+        th.textContent = key;
+        header.appendChild(th);
     });
 
-    table.appendChild(headerRow);
+    table.appendChild(header);
 
     rows.forEach(row => {
         const tr = document.createElement("tr");
 
-        columns.forEach(column => {
+        Object.values(row).forEach(value => {
             const td = document.createElement("td");
-            td.textContent = row[column] ?? "";
+            td.textContent = value === null ? "" : value;
             tr.appendChild(td);
         });
 
         table.appendChild(tr);
     });
 
-    container.appendChild(table);
+    area.innerHTML = "<h3>Dataset Preview (First 5 Rows)</h3>";
+    area.appendChild(table);
 }
 
 async function trainUploaded() {
-    const target = document.getElementById("targetColumn").value;
-
     if (!datasetUploaded) {
-        showMessage("trainingResult", "Upload a dataset first.");
+        showMessage("trainResult", "Upload a dataset first.");
         return;
     }
 
+    const target = document.getElementById("targetColumn").value;
+
     if (!target) {
-        showMessage("trainingResult", "Please select a target column.");
+        showMessage("trainResult", "Please select a target column.");
         return;
     }
 
     const button = document.getElementById("trainButton");
     button.disabled = true;
-    modelTrained = false;
-
-    showMessage("trainingResult", "Training your dataset...");
+    showMessage("trainResult", "Training your model...");
 
     try {
         const response = await fetch("/train-uploaded", {
             method: "POST",
-            headers: { "Content-Type": "application/json" },
-            body: JSON.stringify({ target_column: target })
+            headers: {
+                "Content-Type": "application/json"
+            },
+            body: JSON.stringify({
+                target_column: target
+            })
         });
 
         const data = await response.json();
@@ -600,86 +605,93 @@ async function trainUploaded() {
             throw new Error(data.detail || "Training failed");
         }
 
-        featureColumns = data.feature_columns;
+        uploadedFeatures = data.feature_columns;
         modelTrained = true;
 
+        updateStage(1, true);
+        updateStage(2, true);
+        updateStage(3, true);
+        updateStage(4, true);
+        updateStage(5, false);
+
         showMessage(
-            "trainingResult",
+            "trainResult",
             "Model trained successfully!\nAccuracy: " +
-            (data.accuracy * 100).toFixed(2) + "%\nTraining samples: " +
-            data.training_samples + "\nTesting samples: " +
-            data.testing_samples + "\nTarget column: " + data.target_column
+            (data.accuracy * 100).toFixed(2) +
+            "%\nTraining samples: " + data.training_samples +
+            "\nTesting samples: " + data.testing_samples +
+            "\nTarget column: " + data.target_column
         );
 
         createPredictionInputs();
 
-        updateVirtualLab(
-            4,
-            "Model training and evaluation completed successfully. You can now test a prediction."
-        );
-
-        mentorSpeak("Your model has learned patterns from the training data and completed evaluation. Now try a new prediction.");
+        mentorSpeak("Model training completed! The model has learned patterns from your training data. You can now test it with new values.");
 
     } catch (error) {
         modelTrained = false;
-        showMessage("trainingResult", error.message);
-        updateVirtualLab(1, "Training could not be completed. Check your dataset and target column.");
-        mentorSpeak("There was a problem during training. Please check your dataset.");
+        showMessage("trainResult", "Error: " + error.message);
     } finally {
         button.disabled = false;
     }
 }
 
 function createPredictionInputs() {
-    const container = document.getElementById("predictionInputs");
-    container.replaceChildren();
+    const area = document.getElementById("predictionInputs");
+    area.innerHTML = "";
 
-    featureColumns.forEach((column, index) => {
-        const wrapper = document.createElement("div");
-
+    uploadedFeatures.forEach(feature => {
         const label = document.createElement("label");
-        label.textContent = column;
+        label.textContent = feature + ": ";
 
         const input = document.createElement("input");
         input.type = "number";
         input.step = "any";
-        input.id = "feature_" + index;
-        input.placeholder = "Enter " + column;
+        input.id = "feature_" + feature;
+        input.placeholder = "Enter " + feature;
+        input.required = true;
 
-        wrapper.appendChild(label);
-        wrapper.appendChild(input);
-        container.appendChild(wrapper);
+        area.appendChild(label);
+        area.appendChild(input);
+        area.appendChild(document.createElement("br"));
     });
-
-    document.getElementById("predictButton").disabled = false;
 }
 
 async function predictUploaded() {
-    if (!modelTrained || featureColumns.length === 0) {
-        showMessage("predictionResult", "Train your dataset model first.");
+    if (!modelTrained) {
+        showMessage("predictionResult", "Train your uploaded model first.");
         return;
     }
 
-    const features = featureColumns.map((column, index) => {
-        const value = document.getElementById("feature_" + index).value;
-        return value.trim() === "" ? NaN : Number(value);
-    });
+    const values = [];
 
-    if (features.some(value => !Number.isFinite(value))) {
-        showMessage("predictionResult", "Enter a valid number for every feature.");
-        return;
+    for (const feature of uploadedFeatures) {
+        const input = document.getElementById("feature_" + feature);
+        const value = Number(input.value);
+
+        if (input.value.trim() === "" || !Number.isFinite(value)) {
+            showMessage(
+                "predictionResult",
+                "Please enter a valid value for " + feature
+            );
+            return;
+        }
+
+        values.push(value);
     }
 
     const button = document.getElementById("predictButton");
     button.disabled = true;
-
     showMessage("predictionResult", "Making prediction...");
 
     try {
         const response = await fetch("/predict-uploaded", {
             method: "POST",
-            headers: { "Content-Type": "application/json" },
-            body: JSON.stringify({ features })
+            headers: {
+                "Content-Type": "application/json"
+            },
+            body: JSON.stringify({
+                features: values
+            })
         });
 
         const data = await response.json();
@@ -688,22 +700,119 @@ async function predictUploaded() {
             throw new Error(data.detail || "Prediction failed");
         }
 
-        showMessage("predictionResult", "AI Prediction: " + data.prediction);
-
-        updateVirtualLab(
-            5,
-            "All five learning stages have been completed for this experiment."
+        showMessage(
+            "predictionResult",
+            "AI Prediction: " + data.prediction
         );
 
-        mentorSpeak("Prediction completed! Your AI model has used what it learned to make a prediction.");
+        updateStage(5, true);
+
+        mentorSpeak("Prediction completed! Your model used the patterns it learned to make a prediction for new input data.");
 
     } catch (error) {
-        showMessage("predictionResult", error.message);
+        showMessage("predictionResult", "Error: " + error.message);
     } finally {
         button.disabled = false;
     }
 }
 
+/* ROBOT MENTOR KNOWLEDGE BASE */
+
+const mentorKnowledge = [
+    {
+        keywords: ["what is ai", "artificial intelligence", "define ai"],
+        answer: "Artificial Intelligence, or AI, is a field of computer science that develops systems capable of performing tasks that normally require human intelligence, such as recognizing images, understanding language and making predictions."
+    },
+    {
+        keywords: ["what is machine learning", "define machine learning", "what is ml"],
+        answer: "Machine Learning is a part of AI. It allows computers to learn patterns from data and use those patterns to make predictions or decisions."
+    },
+    {
+        keywords: ["what is dataset", "what is data", "dataset"],
+        answer: "A dataset is a collection of data used to train and test a machine learning model. It can contain numbers, text, images or other information."
+    },
+    {
+        keywords: ["what is feature", "features", "input column"],
+        answer: "A feature is an input variable used by a machine learning model to learn patterns. In our sample dataset, study_hours and attendance are features."
+    },
+    {
+        keywords: ["what is target", "target column", "label"],
+        answer: "The target is the column that the model is trained to predict. In our sample dataset, result is the target because the model predicts Pass or Fail."
+    },
+    {
+        keywords: ["what is training", "model training", "how train"],
+        answer: "Model training is the process where an algorithm learns patterns from training data. Our platform currently uses a Decision Tree model for this experiment."
+    },
+    {
+        keywords: ["what is testing", "test data", "testing data"],
+        answer: "Testing checks how well a trained model works on data that was not used during training. It helps us estimate how well the model may perform on new examples."
+    },
+    {
+        keywords: ["what is accuracy", "model accuracy"],
+        answer: "Accuracy measures the proportion of correct predictions out of all predictions. For example, 8 correct predictions out of 10 gives 80% accuracy. Small test datasets can make accuracy unreliable."
+    },
+    {
+        keywords: ["what is prediction", "how prediction", "predict"],
+        answer: "Prediction means using a trained model to estimate an output for new input data. Our platform accepts feature values and returns the model's predicted result."
+    },
+    {
+       keywords: ["what is overfitting", "overfitting", "over fitting", "what is over fitting"],        answer: "Overfitting happens when a model learns the training examples too closely, including noise. It may perform well on training data but poorly on new data."
+    },
+    {
+        keywords: ["what is decision tree", "decision tree"],
+        answer: "A Decision Tree is a machine learning algorithm that makes decisions using a tree-like structure of questions and conditions. It can be used for classification and regression."
+    },
+    {
+        keywords: ["what is classification", "classification"],
+        answer: "Classification is a machine learning task that predicts a category or class. For example, predicting whether a result is Pass or Fail is classification."
+    },
+    {
+        keywords: ["what is virtual lab", "virtual ai lab"],
+        answer: "The Virtual AI Lab shows the main stages of a machine learning experiment: preparing data, splitting data, training, evaluating and making predictions."
+    },
+    {
+        keywords: ["hello", "hi", "hey"],
+        answer: "Hello! Welcome to AI Platform. I can help you understand AI, machine learning, datasets, model training and predictions. What would you like to learn?"
+    },
+    {
+        keywords: ["thank you", "thanks"],
+        answer: "You're welcome! Keep exploring and learning. Every experiment helps you understand AI better."
+    }
+];
+
+function getMentorAnswer(question) {
+    const text = question.toLowerCase().replace(/[?!.,]/g, " ").trim();
+
+    for (const item of mentorKnowledge) {
+        if (item.keywords.some(word => text.includes(word))) {
+            return item.answer;
+        }
+    }
+
+    return "I don't have an answer for that question yet. Try asking about AI, Machine Learning, datasets, features, target columns, model training, testing, accuracy, prediction or overfitting.";
+}
+
+function askMentor() {
+    const input = document.getElementById("mentorInput");
+    const question = input.value.trim();
+
+    if (!question) {
+        return;
+    }
+
+    addChatMessage("You", question, true);
+
+    const answer = getMentorAnswer(question);
+    mentorSpeak(answer);
+
+    input.value = "";
+    input.focus();
+}
+
+function askQuick(question) {
+    document.getElementById("mentorInput").value = question;
+    askMentor();
+}
 </script>
 
 </body>
